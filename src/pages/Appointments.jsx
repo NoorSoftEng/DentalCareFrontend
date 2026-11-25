@@ -318,13 +318,17 @@ function Appointments() {
 
             {/* Add / Edit Modal */}
             {showModal && (
-                <div
-                    className="modal d-block"
-                    tabIndex="-1"
-                    style={{
-                        backgroundColor: 'rgba(0,0,0,0.5)'
-                    }}
-                >
+<div
+    className="modal d-block"
+    tabIndex="-1"
+    style={{
+        backgroundColor: 'rgba(0,0,0,0.5)',
+        position: 'fixed',
+        inset: 0,
+        overflowY: 'auto',
+        zIndex: 1055
+    }}
+>
 
                     <div className="modal-dialog modal-dialog-centered modal-dialog-scrollable">
 
