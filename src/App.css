@@ -1,0 +1,22 @@
+.sidebar-wrapper {
+    width: 240px;
+    min-width: 240px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    overflow-y: auto;
+    z-index: 1000;
+}
+
+.main-wrapper {
+    margin-left: 240px;
+    width: calc(100% - 240px);
+    min-height: 100vh;
+}
+
+.main-wrapper > nav {
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
