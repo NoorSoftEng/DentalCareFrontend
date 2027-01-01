@@ -51,6 +51,21 @@ A full-stack web application designed to simplify dental clinic operations throu
 4. Navigate to Patients to manage patient records.
 5. Navigate to Appointments to manage appointments.
 
+## 📸 Screenshots
+
+### Dashboard
+![Dashboard](./screenshots/Dashboard.png)
+
+### Login
+![Login](./screenshots/Login.png)
+
+### Patients Management
+![Patients](./screenshots/Patients.png)
+
+### Appointments
+![Appointments](./screenshots/Appointments.png)
+
+
 ## 📂 Source Code
 
 - [Frontend Repository](https://github.com/NoorSoftEng/DentalCareFrontend)
